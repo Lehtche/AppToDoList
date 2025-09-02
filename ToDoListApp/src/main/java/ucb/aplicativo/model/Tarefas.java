@@ -11,18 +11,47 @@ package ucb.aplicativo.model;
 public class Tarefas {
     private String nome;
     private String descricao;
+    private boolean completa;
     
     
       //Construtor com parametro
  public Tarefas(String t_nome, String t_descricao){ 
      this.nome = t_nome;
      this.descricao = t_descricao;
+     this.completa = false;
     }
  
   public void printarTarefa(){
-        System.out.println("Nome da tarefa:" + this.nome + "Descricao:" + this.descricao);
+        System.out.println("Nome da tarefa:" + this.nome + "|| Descricao:" + this.descricao + "|| Esta completa?:"+ this.completa );
     }
     
+  public String getNome(){
+      return nome;
+  }
+  
+  public void setNome(String nome){
+      this.nome = nome;
+  }
+  
+  public String getDescricao(){
+      return descricao;
+  }
+  
+  public void setDescricao(String descricao){
+      this.descricao = descricao;
+  }
+  
+   // Getter para a variável booleana
+    public boolean isCompleta() {
+        return completa;
+    }
+
+    // Setter para a variável booleana
+    public void setCompleta(boolean completa) {
+        this.completa = completa;
+    }
+
+  
     
 }// end class Tarefas
 
