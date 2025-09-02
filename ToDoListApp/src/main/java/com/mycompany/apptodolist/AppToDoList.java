@@ -3,7 +3,7 @@
  */
 
 package com.mycompany.apptodolist;
-import ucb.aplicativo.model.Tarefas;
+import ucb.aplicativo.model.Tarefa;
 /**
  *
  * @author leticia.delmilio
@@ -11,7 +11,7 @@ import ucb.aplicativo.model.Tarefas;
 public class AppToDoList {
 
     public static void main(String[] args) {
-        Tarefas minhaTarefa = new Tarefas("Fazer a atividade","Criar um código");
+        Tarefa minhaTarefa = new Tarefa("Fazer a atividade","Criar um código");
         
         minhaTarefa.printarTarefa();
         
